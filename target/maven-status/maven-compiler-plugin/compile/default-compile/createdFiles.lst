@@ -1,6 +1,8 @@
 posjavaproject\Entity\Product.class
+leftPanel\LeftPanel.class
 posjavaproject\Connection\DatabaseConnection.class
-posjavaproject\Entity\ButtonPanel$1.class
+leftPanel\ButtonPanel$1.class
+leftPanel\ButtonPanel.class
 posjavaproject\Entity\ProductPanel.class
 posjavaproject\POSJavaProject.class
-posjavaproject\Entity\ButtonPanel.class
+leftPanel\Cart.class

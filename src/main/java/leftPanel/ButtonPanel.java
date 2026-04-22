@@ -1,4 +1,4 @@
-package posjavaproject.Entity;
+package leftPanel;
 
 import java.awt.Color;
 import java.awt.Font;
@@ -79,26 +79,7 @@ public class ButtonPanel extends JPanel {
                 }
             });
         }
-//        for (int i = 0; i < digitButton.length; i++) {
-//            String digitValue = digitButton[i];
-//            JButton digitButton = new JButton(digitValue);
-//            if("x".contains(digitValue)){
-//                digitButton.setBackground(Color.red);
-//            }
-//            if (x != 4 && y != 5) {
-//                gbc.gridx = x;
-//                gbc.gridy = y;
-//                gbc.gridwidth = 1;
-//                digitButton.setFocusable(false);
-//                add(digitButton, gbc);
-//                x++;
-//                if (x == 4) {
-//                    y++;
-//                    x = 0;
-//                }
-//
-//            }
-//        }
+
         btn0 = new JButton("0");
         gbc.gridx = 2;
         gbc.gridy = 4;

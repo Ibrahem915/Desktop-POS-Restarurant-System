@@ -39,7 +39,7 @@ public class ProductPanel extends JPanel {
         
         btn.addActionListener(e ->{
             Object[] rowData = {product.getPName(),product.getCount(),product.getPrice()};
-            POSJavaProject.model.addRow(rowData);
+//            POSJavaProject.model.addRow(rowData);
         });
         this.add(btn);
         this.revalidate();
