@@ -27,11 +27,11 @@ public class Product {
 
     }
 
-    public String getName() {
+    public String getPName() {
         return name;
     }
 
-    public void setName(String name) {
+    public void setPName(String name) {
         this.name = name;
     }
 

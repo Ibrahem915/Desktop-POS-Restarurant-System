@@ -27,7 +27,7 @@ public class ProductPanel extends JPanel {
         
     }
     public void addProdcutButton(Product product){
-        String buttonText = "<html><center>" + product.getName() +"<br>"+ product.getPrice()+"JD</center></htm>";
+        String buttonText = "<html><center>" + product.getPName() +"<br>"+ product.getPrice()+"JD</center></htm>";
         JButton btn = new JButton(buttonText);
         
         //btn styles
@@ -38,7 +38,8 @@ public class ProductPanel extends JPanel {
         btn.setFocusPainted(false);
         
         btn.addActionListener(e ->{
-            
+            Object[] rowData = {product.getPName(),product.getCount(),product.getPrice()};
+            POSJavaProject.model.addRow(rowData);
         });
         this.add(btn);
         this.revalidate();

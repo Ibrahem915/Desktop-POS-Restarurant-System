@@ -3,6 +3,7 @@ package posjavaproject;
 //import java.awt.HeadlessException;
 import javax.swing.*;
 import java.awt.*;
+import javax.swing.table.DefaultTableModel;
 import posjavaproject.Entity.ButtonPanel;
 import posjavaproject.Entity.Product;
 import posjavaproject.Entity.ProductPanel;
@@ -20,7 +21,8 @@ public class POSJavaProject extends JFrame {
     //textcartPanel
     JTextArea cartText;
     JScrollPane scrollcart;
-
+    String[] columns = {"Data","Count", "Price"};
+    public static DefaultTableModel model;
     //Grid Bag Constrains
     public POSJavaProject() {
         super("POS System");
@@ -44,14 +46,16 @@ public class POSJavaProject extends JFrame {
         //CartText
         //Switch to table have a three column //data //count //price
         //Each object your add to the cart should take a one row 
-
+         model = new DefaultTableModel(columns,0);
+        
+        JTable carTable = new JTable(model);
 
         // Enable automatic line wrapping
 //                        cartText.setLineWrap(true);
         // Ensure wrapping happens at word boundaries
 //                        cartText.setWrapStyleWord(true);
         //ScrollPanelCart
-        scrollcart = new JScrollPane();
+        scrollcart = new JScrollPane(carTable);
 //                        scrollcart.setLayout(new BorderLayout());
         scrollcart.setHorizontalScrollBarPolicy(JScrollPane.HORIZONTAL_SCROLLBAR_NEVER);
 
